@@ -157,6 +157,26 @@ If you find this project useful, please give us a star ⭐ to support our work a
 ## 🤝 Citation
 If our summary is helpful to you, please quote the following papers  
 
+@article{hu2027deep,
+  title={Deep dual-domain prior for unsupervised sparse multispectral photoacoustic tomography reconstruction},
+  author={Hu, Chaobin and Chen, Long and Yao, Jingqi and Mo, Zongxin and Wei, Anqi and Zhong, Yutian and He, Jinchuan and Qi, Li},
+  journal={Optics \& Laser Technology},
+  volume={205},
+  pages={116969},
+  year={2027},
+  publisher={Elsevier}
+}
+
+@article{hu2026self,
+  title={Self-supervised photoacoustic tomography image reconstruction based on multi-curve forward projection and implicit neural representation},
+  author={Hu, Chaobin and Mo, Zongxin and Zhong, Yutian and Wei, Anqi and Liang, Zhaoyong and Qi, Li},
+  journal={Optics \& Laser Technology},
+  volume={196},
+  pages={114698},
+  year={2026},
+  publisher={Elsevier}
+}
+
 @article{zhong2024unsupervised,  
   title={Unsupervised adversarial neural network for enhancing vasculature in photoacoustic tomography images using optical coherence tomography angiography},  
   author={Zhong, Yutian and Liu, Zhenyang and Zhang, Xiaoming and Liang, Zhaoyong and Chen, Wufan and Dai, Cuixia and Qi, Li},  
